@@ -1,0 +1,31 @@
+Asortimento_sarasas
+"01" "Ausines" 48
+"02" "Kolonele" 25
+"03" "USB_USB-C laidas" 100
+"04" "USB_USB laidas" 10
+"05" "USB_Micro-USB laidas" 20
+"06" "USB-C_USB-C laidas" 20
+"07" "USB-C_Micro-USB laidas" 15
+"08" "Pele" 40
+"09" "Klaviatura" 35
+"10" "Monitorius" 12
+"11" "Zibintuvelis" 30
+"12" "Ikroviklis" 60
+"13" "Nesiojamo kompiuterio deklas" 18
+"14" "HDMI_HDMI laidas" 45
+"15" "HDMI_Micro-HDMI laidas" 14
+"16" "Atminties korele" 70
+"17" "USB atmintine" 80
+"18" "Isorinis diskas" 9
+"19" "Maitinimo blokas" 22
+"20" "Routeris" 11
+"21" "Tinklo laidas" 55
+"22" "Kamera" 16
+"23" "Mikrofonas" 13
+"24" "Garsiakalbis" 27
+"25" "Baterijos AA" 200
+"26" "Baterijos AAA" 180
+"27" "Ekrano valiklis" 33
+"28" "Peles kilimelis" 50
+"29" "Telefono laikiklis" 24
+"30" "Prailgintuvas" 19

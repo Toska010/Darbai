@@ -7,10 +7,6 @@
 #include <string>
 #include <vector>
 
-#ifndef SANDELIO_FAILAS
-#define SANDELIO_FAILAS "sandelis.txt"
-#endif
-
 using namespace std;
 
 struct OperacijosRezultatas {

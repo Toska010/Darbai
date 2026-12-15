@@ -28,4 +28,4 @@ Asortimento_sarasas
 "27" "Ekrano valiklis" 33
 "28" "Peles kilimelis" 50
 "29" "Telefono laikiklis" 24
-"30" "Prailgintuvas" 19
+"30" "Prailgintuvas" 21
